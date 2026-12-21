@@ -1,0 +1,13 @@
+{
+  "accuracy": 1.0,
+  "per_class_f1": {
+    "normal": 1.0,
+    "voltage_sag": 1.0,
+    "voltage_swell": 1.0,
+    "harmonics": 1.0,
+    "transient": 1.0,
+    "interruption": 1.0
+  },
+  "n_train": 1260,
+  "n_test": 540
+}
